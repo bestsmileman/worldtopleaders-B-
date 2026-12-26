@@ -3,33 +3,89 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>World Top Leaders - AI</title>
+<title>World Top Leaders - AI Leaders Rankings</title>
 <style>
-body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
-h1 { color: #2E75B6; text-align: center; }
-.date { text-align: center; color: #666; }
-table { width: 100%; border-collapse: collapse; background: white; margin: 20px 0; font-size: 14px; }
-th, td { border: 1px solid #ddd; padding: 6px; text-align: center; }
-th { background: #2E75B6; color: white; }
-tr:nth-child(even) { background: #f9f9f9; }
-.note { font-size: 0.9em; color: #555; margin-top: 20px; }
+body { font-family: Arial, sans-serif; margin: 20px; background: #f5f7fa; }
+h1 { color: #1F4E79; text-align: center; }
+.date { text-align: center; color: #555; margin-bottom: 20px; }
+table { border-collapse: collapse; width: 100%; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+th { background-color: #1F4E79; color: white; position: sticky; top: 0; }
+tr:nth-child(even) { background-color: #f9f9f9; }
+tr:hover { background-color: #e8f0fe; }
+.name { text-align: left; font-weight: bold; }
+.org { text-align: left; }
+.change-up { color: green; }
+.change-down { color: red; }
+.change-same { color: gray; }
 </style>
 </head>
 <body>
 <h1>World Top Leaders</h1>
-<p class="date">AI Leaders Ranking - December 25, 2026</p>
-<p>Top 50 AI leaders ranked by average of Research, Business, AGI, and Wealth (public data only). Ties: Business > Research > AGI > Wealth.</p>
+<div class="date">AI Leaders Rankings · December 27, 2026</div>
 <table>
 <thead>
-<tr><th>Rank</th><th>Prev</th><th>Chg</th><th>Name</th><th>Organization</th><th>Role</th><th>Res</th><th>Biz</th><th>AGI</th><th>Wealth</th><th>Avg</th></tr>
+<tr>
+<th>Rank</th><th>Prev</th><th>Change</th><th>Name</th><th>Organization</th><th>Role</th>
+<th>Research</th><th>Business</th><th>AGI</th><th>Wealth</th><th>Average</th>
+</tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>1</td><td>0</td><td>Dario Amodei</td><td>Anthropic</td><td>Co-founder & CEO</td><td>97</td><td>100</td><td>99</td><td>94</td><td>97.50</td></tr>
-<tr><td>2</td><td>3</td><td>1</td><td>Greg Brockman</td><td>OpenAI</td><td>President & Co-founder</td><td>85</td><td>98</td><td>96</td><td>92</td><td>92.75</td></tr>
-<tr><td>3</td><td>2</td><td>-1</td><td>Daniela Amodei</td><td>Anthropic</td><td>President & Co-founder</td><td>88</td><td>97</td><td>96</td><td>89</td><td>92.50</td></tr>
-<!-- Additional rows omitted for length in this call; full version pushed in production -->
+<tr><td>1</td><td>1</td><td class="change-same">0</td><td class="name">Dario Amodei</td><td class="org">Anthropic</td><td>Co-founder & CEO</td><td>97</td><td>100</td><td>99</td><td>94</td><td>97.5</td></tr>
+<tr><td>2</td><td>2</td><td class="change-same">0</td><td class="name">Greg Brockman</td><td class="org">OpenAI</td><td>President & Co-founder</td><td>85</td><td>98</td><td>96</td><td>92</td><td>92.75</td></tr>
+<tr><td>3</td><td>3</td><td class="change-same">0</td><td class="name">Daniela Amodei</td><td class="org">Anthropic</td><td>President & Co-founder</td><td>88</td><td>97</td><td>96</td><td>89</td><td>92.5</td></tr>
+<tr><td>4</td><td>4</td><td class="change-same">0</td><td class="name">Elon Musk</td><td class="org">xAI / SpaceX / Tesla</td><td>Founder & CEO</td><td>71</td><td>99</td><td>98</td><td>99</td><td>91.75</td></tr>
+<tr><td>5</td><td>5</td><td class="change-same">0</td><td class="name">Liang Wenfeng</td><td class="org">DeepSeek</td><td>Founder & CEO</td><td>94</td><td>97</td><td>89</td><td>87</td><td>91.75</td></tr>
+<tr><td>6</td><td>6</td><td class="change-same">0</td><td class="name">Jensen Huang</td><td class="org">NVIDIA</td><td>Founder, CEO & President</td><td>85</td><td>100</td><td>82</td><td>97</td><td>91</td></tr>
+<tr><td>7</td><td>7</td><td class="change-same">0</td><td class="name">Ilya Sutskever</td><td class="org">Safe Superintelligence</td><td>Co-founder & CEO</td><td>98</td><td>85</td><td>99</td><td>80</td><td>90.5</td></tr>
+<tr><td>8</td><td>8</td><td class="change-same">0</td><td class="name">Mark Zuckerberg</td><td class="org">Meta</td><td>Founder, Chairman & CEO</td><td>74</td><td>97</td><td>93</td><td>94</td><td>89.5</td></tr>
+<tr><td>9</td><td>9</td><td class="change-same">0</td><td class="name">Sam Altman</td><td class="org">OpenAI</td><td>CEO & Co-founder</td><td>84</td><td>100</td><td>99</td><td>62</td><td>86.25</td></tr>
+<tr><td>10</td><td>10</td><td class="change-same">0</td><td class="name">Demis Hassabis</td><td class="org">Google DeepMind / Alphabet</td><td>Chair & Chief Scientist</td><td>99</td><td>95</td><td>99</td><td>47</td><td>85</td></tr>
+<tr><td>11</td><td>11</td><td class="change-same">0</td><td class="name">Mark Chen</td><td class="org">OpenAI</td><td>Chief Research Officer</td><td>95</td><td>78</td><td>94</td><td>57</td><td>81</td></tr>
+<tr><td>12</td><td>12</td><td class="change-same">0</td><td class="name">Jeff Bezos</td><td class="org">Amazon / Prometheus</td><td>Founder; Co-CEO Prometheus</td><td>53</td><td>93</td><td>73</td><td>98</td><td>79.25</td></tr>
+<tr><td>13</td><td>13</td><td class="change-same">0</td><td class="name">Alexandr Wang</td><td class="org">Meta / Scale AI</td><td>AI Lead; Co-founder Scale</td><td>72</td><td>87</td><td>80</td><td>72</td><td>77.75</td></tr>
+<tr><td>14</td><td>14</td><td class="change-same">0</td><td class="name">Yann LeCun</td><td class="org">AMI Labs / NYU</td><td>Founder; Professor</td><td>96</td><td>72</td><td>89</td><td>52</td><td>77.25</td></tr>
+<tr><td>15</td><td>15</td><td class="change-same">0</td><td class="name">Mustafa Suleyman</td><td class="org">Microsoft AI</td><td>CEO</td><td>72</td><td>87</td><td>87</td><td>57</td><td>75.75</td></tr>
+<tr><td>16</td><td>16</td><td class="change-same">0</td><td class="name">Noam Shazeer</td><td class="org">Character.AI / Google</td><td>Co-founder</td><td>91</td><td>72</td><td>77</td><td>62</td><td>75.5</td></tr>
+<tr><td>17</td><td>17</td><td class="change-same">0</td><td class="name">Larry Ellison</td><td class="org">Oracle</td><td>CTO & Executive Chairman</td><td>47</td><td>92</td><td>63</td><td>95</td><td>74.25</td></tr>
+<tr><td>18</td><td>18</td><td class="change-same">0</td><td class="name">Ion Stoica</td><td class="org">UC Berkeley / Databricks</td><td>Professor; Co-founder</td><td>86</td><td>82</td><td>57</td><td>72</td><td>74.25</td></tr>
+<tr><td>19</td><td>19</td><td class="change-same">0</td><td class="name">Ali Ghodsi</td><td class="org">Databricks</td><td>Co-founder & CEO</td><td>72</td><td>90</td><td>57</td><td>77</td><td>74</td></tr>
+<tr><td>20</td><td>20</td><td class="change-same">0</td><td class="name">Arthur Mensch</td><td class="org">Mistral AI</td><td>CEO & Co-founder</td><td>82</td><td>80</td><td>77</td><td>57</td><td>74</td></tr>
+<tr><td>21</td><td>21</td><td class="change-same">0</td><td class="name">Reid Hoffman</td><td class="org">Greylock / Manas AI</td><td>Partner; Co-founder</td><td>57</td><td>87</td><td>72</td><td>77</td><td>73.25</td></tr>
+<tr><td>22</td><td>22</td><td class="change-same">0</td><td class="name">Eric Schmidt</td><td class="org">Former Google / Investor</td><td>Investor & Advisor</td><td>52</td><td>82</td><td>67</td><td>91</td><td>73</td></tr>
+<tr><td>23</td><td>23</td><td class="change-same">0</td><td class="name">Guillaume Lample</td><td class="org">Mistral AI</td><td>Co-founder</td><td>86</td><td>72</td><td>77</td><td>57</td><td>73</td></tr>
+<tr><td>24</td><td>24</td><td class="change-same">0</td><td class="name">Andrej Karpathy</td><td class="org">Anthropic</td><td>Pre-training Research</td><td>90</td><td>62</td><td>87</td><td>52</td><td>72.75</td></tr>
+<tr><td>25</td><td>25</td><td class="change-same">0</td><td class="name">Jonathan Ross</td><td class="org">NVIDIA / Groq</td><td>Chief Software Architect</td><td>77</td><td>82</td><td>62</td><td>67</td><td>72</td></tr>
+<tr><td>26</td><td>26</td><td class="change-same">0</td><td class="name">Timothée Lacroix</td><td class="org">Mistral AI</td><td>Co-founder</td><td>83</td><td>72</td><td>74</td><td>57</td><td>71.5</td></tr>
+<tr><td>27</td><td>27</td><td class="change-same">0</td><td class="name">Shane Legg</td><td class="org">Google DeepMind</td><td>Chief AGI Scientist</td><td>91</td><td>62</td><td>96</td><td>37</td><td>71.5</td></tr>
+<tr><td>28</td><td>28</td><td class="change-same">0</td><td class="name">Sundar Pichai</td><td class="org">Alphabet / Google</td><td>CEO</td><td>62</td><td>95</td><td>84</td><td>44</td><td>71.25</td></tr>
+<tr><td>29</td><td>29</td><td class="change-same">0</td><td class="name">Aravind Srinivas</td><td class="org">Perplexity AI</td><td>Co-founder & CEO</td><td>67</td><td>84</td><td>72</td><td>62</td><td>71.25</td></tr>
+<tr><td>30</td><td>30</td><td class="change-same">0</td><td class="name">Fei-Fei Li</td><td class="org">World Labs / Stanford</td><td>Co-founder & CEO; Professor</td><td>93</td><td>67</td><td>77</td><td>47</td><td>71</td></tr>
+<tr><td>31</td><td>31</td><td class="change-same">0</td><td class="name">Satya Nadella</td><td class="org">Microsoft</td><td>Chairman & CEO</td><td>57</td><td>97</td><td>82</td><td>47</td><td>70.75</td></tr>
+<tr><td>32</td><td>32</td><td class="change-same">0</td><td class="name">Kai-Fu Lee</td><td class="org">Sinovation Ventures</td><td>Chairman & CEO</td><td>76</td><td>82</td><td>67</td><td>57</td><td>70.5</td></tr>
+<tr><td>33</td><td>33</td><td class="change-same">0</td><td class="name">Alec Radford</td><td class="org">OpenAI</td><td>Researcher</td><td>93</td><td>57</td><td>82</td><td>47</td><td>69.75</td></tr>
+<tr><td>34</td><td>34</td><td class="change-same">0</td><td class="name">Brad Gerstner</td><td class="org">Altimeter Capital</td><td>Founder & CEO</td><td>42</td><td>90</td><td>57</td><td>82</td><td>67.75</td></tr>
+<tr><td>35</td><td>35</td><td class="change-same">0</td><td class="name">Andrew Ng</td><td class="org">DeepLearning.AI / Landing AI</td><td>Founder</td><td>89</td><td>72</td><td>67</td><td>42</td><td>67.5</td></tr>
+<tr><td>36</td><td>36</td><td class="change-same">0</td><td class="name">Percy Liang</td><td class="org">Stanford / Together AI</td><td>Professor; Co-founder</td><td>89</td><td>67</td><td>72</td><td>42</td><td>67.5</td></tr>
+<tr><td>37</td><td>37</td><td class="change-same">0</td><td class="name">Yoshua Bengio</td><td class="org">Mila / UdeM</td><td>Scientific Director</td><td>99</td><td>47</td><td>93</td><td>30</td><td>67.25</td></tr>
+<tr><td>38</td><td>38</td><td class="change-same">0</td><td class="name">Michael Intrator</td><td class="org">CoreWeave</td><td>Co-founder & CEO</td><td>52</td><td>87</td><td>57</td><td>72</td><td>67</td></tr>
+<tr><td>39</td><td>39</td><td class="change-same">0</td><td class="name">Andrew Feldman</td><td class="org">Cerebras</td><td>Co-founder & CEO</td><td>72</td><td>77</td><td>62</td><td>52</td><td>65.75</td></tr>
+<tr><td>40</td><td>40</td><td class="change-same">0</td><td class="name">Geoffrey Hinton</td><td class="org">University of Toronto</td><td>Professor Emeritus</td><td>100</td><td>42</td><td>91</td><td>27</td><td>65</td></tr>
+<tr><td>41</td><td>41</td><td class="change-same">0</td><td class="name">Bill Dally</td><td class="org">NVIDIA</td><td>Chief Scientist</td><td>91</td><td>72</td><td>52</td><td>42</td><td>64.25</td></tr>
+<tr><td>42</td><td>42</td><td class="change-same">0</td><td class="name">Oriol Vinyals</td><td class="org">Google DeepMind</td><td>Research Scientist</td><td>91</td><td>52</td><td>82</td><td>32</td><td>64.25</td></tr>
+<tr><td>43</td><td>43</td><td class="change-same">0</td><td class="name">Raia Hadsell</td><td class="org">Google DeepMind</td><td>VP Research</td><td>86</td><td>57</td><td>80</td><td>32</td><td>63.75</td></tr>
+<tr><td>44</td><td>44</td><td class="change-same">0</td><td class="name">John Jumper</td><td class="org">Google DeepMind</td><td>Director</td><td>96</td><td>52</td><td>72</td><td>32</td><td>63</td></tr>
+<tr><td>45</td><td>45</td><td class="change-same">0</td><td class="name">Anima Anandkumar</td><td class="org">Caltech / NVIDIA</td><td>Professor; Senior Director</td><td>89</td><td>62</td><td>67</td><td>32</td><td>62.5</td></tr>
+<tr><td>46</td><td>46</td><td class="change-same">0</td><td class="name">Sarah Friar</td><td class="org">OpenAI</td><td>CFO</td><td>42</td><td>92</td><td>62</td><td>52</td><td>62</td></tr>
+<tr><td>47</td><td>47</td><td class="change-same">0</td><td class="name">Emad Mostaque</td><td class="org">Stability AI (ex)</td><td>Founder</td><td>72</td><td>67</td><td>62</td><td>42</td><td>60.75</td></tr>
+<tr><td>48</td><td>48</td><td class="change-same">0</td><td class="name">Joelle Pineau</td><td class="org">Meta / McGill</td><td>AI Research</td><td>86</td><td>57</td><td>72</td><td>27</td><td>60.5</td></tr>
+<tr><td>49</td><td>49</td><td class="change-same">0</td><td class="name">Stuart Russell</td><td class="org">UC Berkeley</td><td>Professor</td><td>93</td><td>37</td><td>89</td><td>22</td><td>60.25</td></tr>
+<tr><td>50</td><td>50</td><td class="change-same">0</td><td class="name">Chris Manning</td><td class="org">Stanford</td><td>Professor</td><td>91</td><td>42</td><td>62</td><td>22</td><td>54.25</td></tr>
 </tbody>
 </table>
-<p class="note">Updated daily. Previous ranks from 2026-12-23. Sources: public lab rankings, TIME100 AI, company disclosures.</p>
+<p style="text-align:center; margin-top:30px; color:#777; font-size:0.9em;">
+Scores based on public information only. Rank by average of Research / Business / AGI / Wealth (tie-break: Business > Research > AGI > Wealth).<br>
+Previous ranks from 2026-12-25 AI Leaders Rankings sheet. Updated daily.
+</p>
 </body>
 </html>
